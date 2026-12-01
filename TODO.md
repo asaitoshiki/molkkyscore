@@ -6,12 +6,13 @@
 
 ## 高
 
-- [ ] **内部テストに AAB を上げる**（AI が Actions「Android Release」で AAB を作る → 利用者が Play Console の「内部テスト」にアップロード）
-- [ ] **実機での確認**（利用者＋AI）: 最新 APK で、観戦の QR → 友達の端末で観戦と点数入力、テスト通知、お知らせ
+- [ ] **Play Console の「アプリの設定」を埋める**（利用者＋AI）: アプリのアクセス権、広告の有無、コンテンツのレーティング、
+  ターゲットユーザー、データ セーフティ、プライバシーポリシーの URL（`https://molmemo.pages.dev/#/privacy`）。AI が回答案を作る
+- [ ] **プライバシーポリシーの連絡先メールアドレスを決める**（利用者 → AI が記載。データ セーフティとストア掲載に必要）
+- [ ] **クローズドテストのテスターを集める**（利用者）: Android ユーザー 12 人以上（余裕をみて 15〜20 人）。14 日間続けて参加が必要
 
 ## 中（ストア公開まで）
 
-- [ ] プライバシーポリシーの連絡先メールアドレスを入れる（利用者が決める → AI が `src/pages/PrivacyPolicyPage.tsx` に記載）
 - [ ] AdMob の本番 ID に差し替える（利用者が https://admob.google.com でアプリを登録し、アプリ ID と
   インタースティシャルの広告ユニット ID を発行 → AI が `android/app/src/main/AndroidManifest.xml` の
   `com.google.android.gms.ads.APPLICATION_ID` と `src/ads/admob.ts` の `INTERSTITIAL_UNIT` を変更）
